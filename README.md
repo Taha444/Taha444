@@ -21,7 +21,7 @@ I build AI systems that work in the real world, not just in notebooks.
 | Project | What it does | Tech |
 |---|---|---|
 | [**FraudNet**](https://github.com/Taha444/FraudNet) | End-to-end bank fraud detection: trained ML model, REST API and a React dashboard with live transactions and alerts | Python, FastAPI, XGBoost, scikit-learn, React |
-| [**Clinic Booking**](https://github.com/Taha444/clinic-booking) | Web app for booking clinic appointments with SMS notifications | Python, Flask, SQLAlchemy, PostgreSQL, Twilio |
+| **Clinic Booking** *(private)* | Web app for booking clinic appointments with SMS notifications | Python, Flask, SQLAlchemy, PostgreSQL, Twilio |
 | **Wasq Systems HRMS** *(private)* | Commercial HR management system with role-based access control, built and tested with AI coding agents | TypeScript, Python |
 | **Aqualert** *(in progress)* | AI-based water leak detection and localization in buildings using IoT sensors | IoT, Machine Learning, Embedded |
 | **Gold Price Platform** *(private)* | Market data migration to the Twelve Data API with failover, validation and 71 unit tests | Python |
